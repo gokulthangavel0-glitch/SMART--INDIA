@@ -1,0 +1,7 @@
+{
+  "name": "Smart India",
+  "description": "AI-Powered Disaster Prediction and Real-Time Response System Using Autonomous Drone Swarms (Guardian Swarm)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
